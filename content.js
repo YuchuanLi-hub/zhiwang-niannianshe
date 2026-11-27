@@ -54,14 +54,14 @@ window.SITE_CONTENT = {
   ],
   "articles": [
     {
-      "id": "article-1795817523185-zpf4sn",
-      "section": "china",
-      "subcategory": "先秦",
+      "id": "article-1795817632517-2rqb4y",
+      "section": "europe",
+      "subcategory": "古典时代",
       "title": "测试",
       "date": "2026-11-27",
       "tag": "历史随笔",
-      "summary": "这是一个测试",
-      "body": "\u003cp>这是一个测试 主要看能不能发表文章\u003c/p>"
+      "summary": "一个小测试",
+      "body": "\u003cp>哈哈哈\u003c/p>"
     },
     {
       "id": "welcome",
