@@ -54,6 +54,16 @@ window.SITE_CONTENT = {
   ],
   "articles": [
     {
+      "id": "article-1795818205684-4vnngj",
+      "section": "china",
+      "subcategory": "先秦",
+      "title": "测试",
+      "date": "2026-11-27",
+      "tag": "历史随笔",
+      "summary": "这是一篇测试",
+      "body": "\u003cp>测试\u003c/p>"
+    },
+    {
       "id": "article-1795817632517-2rqb4y",
       "section": "europe",
       "subcategory": "古典时代",
