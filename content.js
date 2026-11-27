@@ -10,5 +10,5 @@ window.SITE_CONTENT = {
   {id:'welcome', section:'china', subcategory:'', title:'从这里开始，写下我们的历史', date:'2026-11-27', tag:'写在前面', summary:'一间关于历史的阅读小屋，正在等待更多故事与思考。', body:`<p>欢迎来到知往念念社。</p><p>历史不仅存在于宏大的叙事中，也藏在人物的选择、日常的细节和留存的文字里。我们希望在这里慢慢阅读，认真记录，也让不同的声音相遇。</p><h2>在这里，你可以</h2><p>按分区浏览文章，沿着感兴趣的主题继续探索。随着新的文章加入，这里也会一点点生长。</p><p>知来处，念往昔。愿每一次回望，都能带来新的理解。</p>`}
  ],
  // 在完成 Giscus 配置后填写；具体步骤见 README。
- giscus: {repo:'', repoId:'', category:'', categoryId:''}
+ giscus: {repo:'YuchuanLi-hub/zhiwang-niannianshe', repoId:'R_kgDOV-ms3w', category:'Announcements', categoryId:'DIC_kwDOV-ms384DMIYH'}
 };
